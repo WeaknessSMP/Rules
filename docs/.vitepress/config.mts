@@ -22,7 +22,7 @@ export default defineConfig({
           link: '/rules',
           collapsed: false,
           items: [
-            { text: 'General Rules', link: '/rules/general-rules' },
+            { text: 'Rules', link: '/rules/rules' },
             { text: 'Punishments', link: '/rules/punishments' }
           ]
         },
